@@ -3,6 +3,9 @@
 Deploy **DeepSeek Harness Web UI** (versi `0.2.1-rc.2`) di VPS Ubuntu/Debian apa pun dengan satu perintah. Repo ini berisi seluruh paket instalasi yang sudah terbukti jalan — `package.json` (303 dependensi) + `pnpm-lock.yaml` (versi ter-pin), installer otomatis, dan service systemd.
 
 ---
+```
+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
+```
 
 ## ✨ Fitur
 
