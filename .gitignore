@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+web.log
+web.err.log
+boot_test.log
+install.log
+
+# DSH runtime data
+.dsh/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+*.local
