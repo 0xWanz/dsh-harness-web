@@ -6,9 +6,7 @@ Deploy **DeepSeek Harness Web UI** (versi `0.2.1-rc.2`) di VPS Ubuntu/Debian apa
 ```
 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
 ```
-```
-wget https://raw.githubusercontent.com/winzzy12/0xWanz/main/install.sh && chmod +x install.sh && ./install.sh
-```
+
 
 ## ✨ Fitur
 
