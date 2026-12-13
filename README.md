@@ -24,7 +24,7 @@ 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
 ### 1. Clone repo
 
 ```bash
-git clone https://github.com/<USER>/dsh-harness-web.git
+git clone https://github.com/0xWanz/dsh-harness-web.git
 cd dsh-harness-web
 ```
 
